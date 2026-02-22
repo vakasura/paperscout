@@ -1,0 +1,2 @@
+# PaperScout uses Python stdlib only — no external dependencies
+# stdlib modules used: urllib, json, xml.etree.ElementTree, sys, pathlib, datetime
